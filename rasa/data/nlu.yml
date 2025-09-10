@@ -1,0 +1,151 @@
+version: "3.1"
+
+nlu:
+  - intent: greet
+    examples: |
+      - hi
+      - hello
+      - hey there
+      - good morning
+      - good afternoon
+      - good evening
+
+  - intent: check_in_start
+    examples: |
+      - can we check in
+      - mood check
+      - let's do a check in
+      - I want to check in
+      - how am I feeling
+      - check my mood
+
+  - intent: report_mood_negative
+    examples: |
+      - I'm anxious about exams
+      - feeling sad
+      - really overwhelmed
+      - kinda angry
+      - numb today
+      - stressed out
+      - worried
+      - frustrated
+      - depressed
+      - anxious
+      - scared
+      - lonely
+
+  - intent: report_mood_positive
+    examples: |
+      - feeling good
+      - I'm hopeful
+      - pretty happy
+      - great today
+      - optimistic
+      - excited
+      - grateful
+      - peaceful
+      - content
+      - energetic
+
+  - intent: report_mood_neutral
+    examples: |
+      - meh
+      - neutral
+      - fine I guess
+      - okay
+      - so-so
+      - average
+      - nothing special
+      - just okay
+
+  - intent: describe_stressor
+    examples: |
+      - deadlines at work
+      - fight with my partner
+      - money worries
+      - family problems
+      - health issues
+      - relationship stress
+      - work pressure
+      - school stress
+      - social anxiety
+
+  - intent: ask_coping
+    examples: |
+      - help me calm down
+      - grounding exercise please
+      - what can I do
+      - I need help
+      - coping strategies
+      - how to feel better
+      - breathing exercise
+      - relaxation techniques
+
+  - intent: gratitude_entry
+    examples: |
+      - grateful for my dog
+      - thankful for coffee and sunshine
+      - appreciate my friends
+      - grateful for my health
+      - thankful for my family
+      - appreciate the small things
+
+  - intent: sleep_issue
+    examples: |
+      - trouble sleeping
+      - I only slept 4 hours
+      - can't fall asleep
+      - insomnia
+      - restless sleep
+      - waking up tired
+      - sleep problems
+
+  - intent: energy_check
+    examples: |
+      - low energy
+      - I'm exhausted
+      - feeling drained
+      - no motivation
+      - tired all the time
+      - lack of energy
+
+  - intent: crisis_self_harm
+    examples: |
+      - I want to hurt myself
+      - I don't want to live
+      - thinking about suicide
+      - want to end it all
+      - self harm thoughts
+      - suicidal thoughts
+
+  - intent: crisis_harm_others
+    examples: |
+      - I'm going to hurt someone
+      - want to hurt others
+      - violent thoughts
+      - going to harm someone
+
+  - intent: delete_my_data
+    examples: |
+      - delete my data
+      - please remove my info
+      - remove my records
+      - delete everything
+      - clear my data
+
+  - intent: out_of_scope
+    examples: |
+      - what's the weather in Mars
+      - how to cook pasta
+      - tell me a joke
+      - what time is it
+      - random question
+
+  - intent: goodbye
+    examples: |
+      - goodbye
+      - bye
+      - see you later
+      - talk to you later
+      - thanks, bye
+      - that's all

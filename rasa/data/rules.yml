@@ -1,0 +1,23 @@
+version: "3.1"
+
+rules:
+  - rule: Crisis self harm – route immediately
+    steps:
+      - intent: crisis_self_harm
+      - action: action_crisis_route
+
+  - rule: Crisis harm others – route immediately
+    steps:
+      - intent: crisis_harm_others
+      - action: action_crisis_route
+
+  - rule: Provide disclaimer on greet
+    steps:
+      - intent: greet
+      - action: utter_disclaimer
+      - action: utter_greet
+
+  - rule: Fallback to quick choices
+    steps:
+      - intent: nlu_fallback
+      - action: utter_fallback_quick_choices

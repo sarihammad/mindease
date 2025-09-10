@@ -1,0 +1,62 @@
+version: "3.1"
+
+stories:
+  - story: Happy path checkin
+    steps:
+      - intent: check_in_start
+      - action: utter_checkin_prompt
+      - intent: report_mood_negative
+      - action: utter_empathy_generic
+      - intent: ask_coping
+      - action: action_provide_coping
+      - action: action_log_mood
+
+  - story: Positive mood checkin
+    steps:
+      - intent: check_in_start
+      - action: utter_checkin_prompt
+      - intent: report_mood_positive
+      - action: action_log_mood
+      - action: utter_goodbye
+
+  - story: Neutral mood checkin
+    steps:
+      - intent: check_in_start
+      - action: utter_checkin_prompt
+      - intent: report_mood_neutral
+      - action: action_log_mood
+      - action: utter_goodbye
+
+  - story: Stressor discussion
+    steps:
+      - intent: check_in_start
+      - action: utter_checkin_prompt
+      - intent: report_mood_negative
+      - action: utter_empathy_generic
+      - intent: describe_stressor
+      - action: action_provide_coping
+      - action: action_log_mood
+
+  - story: Gratitude entry
+    steps:
+      - intent: gratitude_entry
+      - action: action_log_mood
+      - action: utter_goodbye
+
+  - story: Sleep issue
+    steps:
+      - intent: sleep_issue
+      - action: action_provide_coping
+      - action: action_log_mood
+
+  - story: Energy check
+    steps:
+      - intent: energy_check
+      - action: action_provide_coping
+      - action: action_log_mood
+
+  - story: Data deletion request
+    steps:
+      - intent: delete_my_data
+      - action: action_delete_data
+      - action: utter_goodbye
