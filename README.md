@@ -1,8 +1,8 @@
-# Wellbeing Check-in Bot
+# MindEase
 
-A privacy-first mental health check-ins chatbot that provides daily mood check-ins, empathetic reflections, and brief coping strategies with robust crisis routing.
+A mental health check-ins chatbot that provides daily mood check-ins, empathetic reflections, and brief coping strategies with robust crisis routing.
 
-## ⚠️ Safety Disclaimer
+## Safety Disclaimer
 
 **This bot is not a substitute for professional mental health care.** If you're experiencing a mental health crisis, please contact your local emergency services or crisis hotline immediately. This tool is designed for general wellbeing support and should not be used for diagnostic purposes.
 
@@ -89,23 +89,6 @@ graph TB
 make compose-up
 ```
 
-## Configuration
-
-### Environment Variables
-
-| Variable               | Default                                  | Description                   |
-| ---------------------- | ---------------------------------------- | ----------------------------- |
-| `RASA_PORT`            | 5005                                     | Rasa server port              |
-| `ACTIONS_PORT`         | 5055                                     | Action server port            |
-| `ENV`                  | dev                                      | Environment (dev/prod)        |
-| `LOG_LEVEL`            | INFO                                     | Logging level                 |
-| `DB_URL`               | sqlite:///./data/moodlogs.sqlite         | Database connection           |
-| `ALLOW_LOGGING`        | false                                    | Enable mood logging           |
-| `EMBEDDING_MODEL`      | sentence-transformers/all-MiniLM-L6-v2   | Embedding model               |
-| `CRISIS_RESOURCE_FILE` | ./resources/crisis_resources.sample.json | Crisis resources              |
-| `TELEGRAM_BOT_TOKEN`   |                                          | Telegram bot token (optional) |
-| `DISABLE_TELEGRAM`     | true                                     | Disable Telegram integration  |
-
 ## Privacy & Data Minimization
 
 - **No logging by default**: Users must explicitly opt-in to mood logging
@@ -126,72 +109,4 @@ make format
 # Unit tests only
 pytest tests/
 ```
-
-## Deployment
-
-### Cloud Platforms
-
-The bot can be deployed on:
-
-- **Render**: Use the provided Dockerfiles
-- **Railway**: Deploy with docker-compose
-- **Google Cloud Run**: Containerized deployment
-- **AWS ECS**: Multi-container setup
-
-### Production Considerations
-
-1. **Environment**: Set `ENV=prod` and appropriate `LOG_LEVEL`
-2. **Database**: Use PostgreSQL for production (update `DB_URL`)
-3. **Resources**: Verify and localize crisis resources for your region
-4. **Monitoring**: Add health checks and logging
-5. **Security**: Use HTTPS and secure environment variables
-
-## Ethics & Safety
-
-### Non-Diagnostic Approach
-
-- Avoids clinical labels and diagnostic language
-- Focuses on coping strategies and resource connection
-- Emphasizes professional care for serious concerns
-
-### Crisis Management
-
-- Immediate routing to emergency services for self-harm/harm-others
-- Country-aware resource lookup
-- Clear escalation policies
-
-### Resource Sourcing
-
-- Crisis resources are sample data only
-- Maintainers must verify and localize for their region
-- Regular updates recommended
-
-## Development
-
-### Project Structure
-
-```
-mindease/
-├── rasa/                 # Rasa NLU/Core configuration
-├── actions/              # FastAPI action server
-├── docker/               # Docker configuration
-├── resources/            # Crisis resources and disclaimers
-├── tests/                # Test files
-├── scripts/              # Utility scripts
-└── .github/workflows/    # CI/CD
-```
-
-### Contributing
-
-1. Follow the existing code style (Black + Ruff)
-2. Add tests for new features
-3. Update documentation for API changes
-4. Ensure crisis detection remains robust
-
-## License
-
-This project is designed for educational and supportive purposes. Please ensure compliance with local regulations regarding mental health services and data protection.
-
-## Support
-
 For technical issues, please check the troubleshooting section in the documentation. For mental health support, please contact your local mental health services or crisis hotline.
