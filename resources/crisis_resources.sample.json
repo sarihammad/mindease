@@ -1,0 +1,272 @@
+{
+  "US": {
+    "emergency": "911",
+    "crisis": "988 (Suicide & Crisis Lifeline)",
+    "resources": [
+      {
+        "name": "National Suicide Prevention Lifeline",
+        "number": "988",
+        "url": "https://suicidepreventionlifeline.org",
+        "type": "crisis"
+      },
+      {
+        "name": "Crisis Text Line",
+        "number": "Text HOME to 741741",
+        "url": "https://www.crisistextline.org",
+        "type": "crisis"
+      },
+      {
+        "name": "National Alliance on Mental Illness (NAMI)",
+        "number": "1-800-950-NAMI (6264)",
+        "url": "https://www.nami.org",
+        "type": "support"
+      },
+      {
+        "name": "SAMHSA National Helpline",
+        "number": "1-800-662-4357",
+        "url": "https://www.samhsa.gov/find-help/national-helpline",
+        "type": "substance_abuse"
+      }
+    ]
+  },
+  "CA": {
+    "emergency": "911",
+    "crisis": "988 (Crisis Services Canada)",
+    "resources": [
+      {
+        "name": "Crisis Services Canada",
+        "number": "988",
+        "url": "https://www.crisisservicescanada.ca",
+        "type": "crisis"
+      },
+      {
+        "name": "Kids Help Phone",
+        "number": "1-800-668-6868",
+        "url": "https://kidshelpphone.ca",
+        "type": "youth"
+      },
+      {
+        "name": "Canadian Mental Health Association",
+        "number": "1-800-875-6213",
+        "url": "https://cmha.ca",
+        "type": "support"
+      }
+    ]
+  },
+  "UK": {
+    "emergency": "999",
+    "crisis": "Samaritans: 116 123",
+    "resources": [
+      {
+        "name": "Samaritans",
+        "number": "116 123",
+        "url": "https://www.samaritans.org",
+        "type": "crisis"
+      },
+      {
+        "name": "Crisis Text Line UK",
+        "number": "Text SHOUT to 85258",
+        "url": "https://www.crisistextline.uk",
+        "type": "crisis"
+      },
+      {
+        "name": "Mind",
+        "number": "0300 123 3393",
+        "url": "https://www.mind.org.uk",
+        "type": "support"
+      },
+      {
+        "name": "CALM (Campaign Against Living Miserably)",
+        "number": "0800 58 58 58",
+        "url": "https://www.thecalmzone.net",
+        "type": "crisis"
+      }
+    ]
+  },
+  "AU": {
+    "emergency": "000",
+    "crisis": "Lifeline: 13 11 14",
+    "resources": [
+      {
+        "name": "Lifeline",
+        "number": "13 11 14",
+        "url": "https://www.lifeline.org.au",
+        "type": "crisis"
+      },
+      {
+        "name": "Beyond Blue",
+        "number": "1300 22 4636",
+        "url": "https://www.beyondblue.org.au",
+        "type": "support"
+      },
+      {
+        "name": "Kids Helpline",
+        "number": "1800 55 1800",
+        "url": "https://kidshelpline.com.au",
+        "type": "youth"
+      },
+      {
+        "name": "Suicide Call Back Service",
+        "number": "1300 659 467",
+        "url": "https://www.suicidecallbackservice.org.au",
+        "type": "crisis"
+      }
+    ]
+  },
+  "DE": {
+    "emergency": "112",
+    "crisis": "TelefonSeelsorge: 0800 111 0 111",
+    "resources": [
+      {
+        "name": "TelefonSeelsorge",
+        "number": "0800 111 0 111",
+        "url": "https://www.telefonseelsorge.de",
+        "type": "crisis"
+      },
+      {
+        "name": "Nummer gegen Kummer",
+        "number": "116 111",
+        "url": "https://www.nummergegenkummer.de",
+        "type": "youth"
+      },
+      {
+        "name": "Deutsche Depressionshilfe",
+        "number": "0800 33 44 533",
+        "url": "https://www.deutsche-depressionshilfe.de",
+        "type": "support"
+      }
+    ]
+  },
+  "FR": {
+    "emergency": "112",
+    "crisis": "SOS Amitié: 09 72 39 40 50",
+    "resources": [
+      {
+        "name": "SOS Amitié",
+        "number": "09 72 39 40 50",
+        "url": "https://www.sos-amitie.org",
+        "type": "crisis"
+      },
+      {
+        "name": "Fil Santé Jeunes",
+        "number": "0 800 235 236",
+        "url": "https://www.filsantejeunes.com",
+        "type": "youth"
+      },
+      {
+        "name": "Fondation Pierre Deniker",
+        "number": "01 42 86 20 20",
+        "url": "https://www.fondationpierredeniker.org",
+        "type": "support"
+      }
+    ]
+  },
+  "IN": {
+    "emergency": "100",
+    "crisis": "KIRAN: 1800-599-0019",
+    "resources": [
+      {
+        "name": "KIRAN Mental Health Rehabilitation Helpline",
+        "number": "1800-599-0019",
+        "url": "https://kiran.nimhans.ac.in",
+        "type": "crisis"
+      },
+      {
+        "name": "iCall",
+        "number": "9152987821",
+        "url": "https://icallhelpline.org",
+        "type": "crisis"
+      },
+      {
+        "name": "Sneha Foundation",
+        "number": "044-24640050",
+        "url": "https://www.snehaindia.org",
+        "type": "crisis"
+      },
+      {
+        "name": "Vandrevala Foundation",
+        "number": "1860-2662-345",
+        "url": "https://www.vandrevalafoundation.com",
+        "type": "crisis"
+      }
+    ]
+  },
+  "JP": {
+    "emergency": "110",
+    "crisis": "Lifeline: 03-3264-4343",
+    "resources": [
+      {
+        "name": "Lifeline Japan",
+        "number": "03-3264-4343",
+        "url": "https://www.lifeline.or.jp",
+        "type": "crisis"
+      },
+      {
+        "name": "TELL Japan",
+        "number": "03-5774-0992",
+        "url": "https://telljp.com",
+        "type": "crisis"
+      },
+      {
+        "name": "Japan Mental Health Association",
+        "number": "03-3504-7080",
+        "url": "https://www.jmha.or.jp",
+        "type": "support"
+      }
+    ]
+  },
+  "BR": {
+    "emergency": "190",
+    "crisis": "CVV: 188",
+    "resources": [
+      {
+        "name": "Centro de Valorização da Vida (CVV)",
+        "number": "188",
+        "url": "https://www.cvv.org.br",
+        "type": "crisis"
+      },
+      {
+        "name": "CAPS (Centro de Atenção Psicossocial)",
+        "number": "Local numbers vary",
+        "url": "https://www.gov.br/saude/pt-br",
+        "type": "support"
+      }
+    ]
+  },
+  "MX": {
+    "emergency": "911",
+    "crisis": "Línea de la Vida: 800 911 2000",
+    "resources": [
+      {
+        "name": "Línea de la Vida",
+        "number": "800 911 2000",
+        "url": "https://www.gob.mx/salud",
+        "type": "crisis"
+      },
+      {
+        "name": "Instituto Nacional de Psiquiatría",
+        "number": "55 4160 5000",
+        "url": "https://www.inprf.gob.mx",
+        "type": "support"
+      }
+    ]
+  },
+  "default": {
+    "emergency": "Local emergency services",
+    "crisis": "Local crisis hotline",
+    "resources": [
+      {
+        "name": "Emergency Services",
+        "number": "Local emergency number",
+        "url": "",
+        "type": "emergency"
+      },
+      {
+        "name": "Crisis Hotline",
+        "number": "Local crisis number",
+        "url": "",
+        "type": "crisis"
+      }
+    ]
+  }
+}
