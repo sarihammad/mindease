@@ -1,0 +1,93 @@
+version: "3.1"
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true
+
+intents:
+  - greet
+  - goodbye
+  - check_in_start
+  - report_mood_positive
+  - report_mood_negative
+  - report_mood_neutral
+  - describe_stressor
+  - ask_coping
+  - gratitude_entry
+  - sleep_issue
+  - energy_check
+  - delete_my_data
+  - crisis_self_harm
+  - crisis_harm_others
+  - abuse_reporting
+  - out_of_scope
+  - nlu_fallback
+
+entities:
+  - mood_label
+  - intensity
+  - stressor_type
+  - sleep_hours
+  - energy_level
+  - consent_logging
+
+slots:
+  mood_label:
+    type: text
+    influence_conversation: true
+  intensity:
+    type: text
+    influence_conversation: true
+  stressor_type:
+    type: text
+    influence_conversation: true
+  consent_logging:
+    type: bool
+    influence_conversation: false
+  user_country:
+    type: text
+    influence_conversation: false
+
+responses:
+  utter_disclaimer:
+    - text: "I'm not a therapist, but I can share supportive steps. If you're in crisis, contact local emergency services."
+
+  utter_greet:
+    - text: "Hi, I'm your check-in buddy. Want a 60-second mood check-in?"
+      buttons:
+        - title: "Yes"
+          payload: "/check_in_start"
+        - title: "Not now"
+          payload: "/goodbye"
+
+  utter_checkin_prompt:
+    - text: "How are you feeling right now? One word is fine."
+
+  utter_empathy_generic:
+    - text: "Thanks for sharing—that takes courage. Would you like a 2-min grounding exercise or talk about what's causing it?"
+      buttons:
+        - title: "Ground me"
+          payload: "/ask_coping"
+        - title: "Talk about it"
+          payload: "/describe_stressor"
+
+  utter_fallback_quick_choices:
+    - text: "I may be misunderstanding. Are you mostly feeling one of these?"
+      buttons:
+        - title: "Anxious"
+          payload: '/report_mood_negative{"mood_label":"anxious"}'
+        - title: "Sad"
+          payload: '/report_mood_negative{"mood_label":"sad"}'
+        - title: "Stressed"
+          payload: '/report_mood_negative{"mood_label":"stressed"}'
+        - title: "Okay"
+          payload: "/report_mood_neutral"
+
+  utter_goodbye:
+    - text: "Take care. I'm here when you want to check in again."
+
+actions:
+  - action_provide_coping
+  - action_log_mood
+  - action_weekly_summary
+  - action_crisis_route

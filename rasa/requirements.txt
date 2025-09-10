@@ -1,0 +1,15 @@
+rasa==3.6.20
+rasa-sdk==3.6.2
+torch==2.3.*
+transformers==4.43.*
+sentence-transformers==2.7.*
+numpy==1.26.*
+scikit-learn==1.5.*
+pydantic==2.*
+uvloop==0.19.*
+orjson==3.*
+python-dotenv==1.0.*
+pytest==8.*
+pytest-asyncio==0.23.*
+ruff==0.5.*
+black==24.*
