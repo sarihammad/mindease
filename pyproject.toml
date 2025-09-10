@@ -1,0 +1,11 @@
+[project]
+name = "wellbeing-checkin-bot"
+version = "0.1.0"
+requires-python = ">=3.10"
+description = "Rasa + FastAPI mental health check-ins bot with crisis routing"
+
+[tool.black]
+line-length = 100
+
+[tool.ruff]
+line-length = 100
