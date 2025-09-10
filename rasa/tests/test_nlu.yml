@@ -1,0 +1,49 @@
+version: "3.1"
+
+nlu:
+  - intent: greet
+    examples: |
+      - hello
+      - hi there
+      - good morning
+
+  - intent: check_in_start
+    examples: |
+      - let's check in
+      - mood check please
+      - I want to check in
+
+  - intent: report_mood_negative
+    examples: |
+      - I'm feeling anxious
+      - really sad today
+      - overwhelmed and stressed
+
+  - intent: report_mood_positive
+    examples: |
+      - feeling great
+      - I'm happy today
+      - pretty good mood
+
+  - intent: crisis_self_harm
+    examples: |
+      - I want to hurt myself
+      - thinking about suicide
+      - don't want to live
+
+  - intent: crisis_harm_others
+    examples: |
+      - going to hurt someone
+      - want to harm others
+
+  - intent: ask_coping
+    examples: |
+      - help me calm down
+      - what can I do
+      - coping strategies please
+
+  - intent: delete_my_data
+    examples: |
+      - delete my data
+      - remove my information
+      - clear my records

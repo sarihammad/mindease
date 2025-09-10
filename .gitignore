@@ -41,9 +41,10 @@ env/
 # Rasa
 logs/
 saved/
-data/
 models/
 .rasa/cache
+# Allow training data
+!rasa/data/
 
 # Database
 *.db

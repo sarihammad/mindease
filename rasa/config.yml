@@ -1,0 +1,22 @@
+language: en
+
+pipeline:
+  - name: WhitespaceTokenizer
+  - name: RegexFeaturizer
+  - name: LexicalSyntacticFeaturizer
+  - name: LanguageModelFeaturizer
+    model_name: "sentence-transformers"
+    model_weights: "${EMBEDDING_MODEL}"
+  - name: DIETClassifier
+    epochs: 75
+    constrain_similarities: true
+  - name: EntitySynonymMapper
+  - name: FallbackClassifier
+    threshold: 0.35
+
+policies:
+  - name: RulePolicy
+    core_fallback_threshold: 0.4
+  - name: TEDPolicy
+    epochs: 50
+  - name: MemoizationPolicy

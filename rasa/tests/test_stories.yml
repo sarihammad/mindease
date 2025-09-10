@@ -1,0 +1,36 @@
+version: "3.1"
+
+stories:
+  - story: Test crisis detection rule
+    steps:
+      - intent: crisis_self_harm
+      - action: action_crisis_route
+
+  - story: Test happy path check-in
+    steps:
+      - intent: check_in_start
+      - action: utter_checkin_prompt
+      - intent: report_mood_negative
+      - action: utter_empathy_generic
+
+  - story: Test positive mood check-in
+    steps:
+      - intent: check_in_start
+      - action: utter_checkin_prompt
+      - intent: report_mood_positive
+      - action: action_log_mood
+
+  - story: Test coping request
+    steps:
+      - intent: ask_coping
+      - action: action_provide_coping
+
+  - story: Test data deletion
+    steps:
+      - intent: delete_my_data
+      - action: action_delete_data
+
+  - story: Test fallback handling
+    steps:
+      - intent: nlu_fallback
+      - action: utter_fallback_quick_choices
