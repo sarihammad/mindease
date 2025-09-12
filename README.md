@@ -2,10 +2,6 @@
 
 A mental health check-ins chatbot that provides daily mood check-ins, empathetic reflections, and brief coping strategies with robust crisis routing.
 
-## Safety Disclaimer
-
-**This bot is not a substitute for professional mental health care.** If you're experiencing a mental health crisis, please contact your local emergency services or crisis hotline immediately. This tool is designed for general wellbeing support and should not be used for diagnostic purposes.
-
 ## Features
 
 - **Daily Mood Check-ins**: Quick, non-intrusive mood assessments
