@@ -1,6 +1,6 @@
 # MindEase
 
-A mental health check-ins chatbot that provides daily mood check-ins, empathetic reflections, and brief coping strategies with robust crisis routing.
+A mental health check-ins chatbot that provides daily mood check-ins, empathetic reflections, and brief coping strategies with crisis routing.
 
 ## Features
 
